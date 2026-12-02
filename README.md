@@ -1,12 +1,7 @@
 <p align="center">
-  <a href="https://github.com/JSeong2024/Cube-Relic">
-    <img
-      src="./.github/assets/readme_banner.png"
-      width="2172"
-      height="724"
-      alt="Cube Relic 배너"
-    />
-  </a>
+  <picture>
+    <img src="./.github/assets/readme_banner.png" alt="Cube Relic 배너"/>
+  </picture>
 </p>
 
 # Cube Relic
